@@ -48,6 +48,12 @@ python app.py
 
 Then open `http://127.0.0.1:5000`. The SQLite database (`instance/reviews.db`) is created automatically on first run. The admin panel is at `/admin`.
 
+## Vercel Demo Deployment
+
+The original site was deployed on PythonAnywhere. A demo copy is also deployed on Vercel. Vercel functions can only write to `/tmp`, so on Vercel the app stores its SQLite database there. **Reviews submitted on the demo are temporary and are cleared when the server restarts.**
+
+The only code change from the original course submission is one line in `app.py`. It sets the Flask `instance_path` to `/tmp/instance` when the `VERCEL` environment variable is present. Locally, the app behaves exactly as before.
+
 ## Analytics Results
 
 After deployment, Google Analytics tracked the site for two days in May 2026:

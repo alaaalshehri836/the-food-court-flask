@@ -6,7 +6,8 @@ from models import db, Review
 import datetime
 import os 
 
-app = Flask(__name__)
+# On Vercel only /tmp is writable, so the SQLite database lives there (demo: data is temporary).
+app = Flask(__name__, instance_path='/tmp/instance' if os.environ.get('VERCEL') else None)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///reviews.db'
 app.config['SECRET_KEY'] = 'secret123'
 
