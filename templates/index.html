@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - The Food Court</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('restaurant_page') }}">Restaurants</a> |
+        <a href="{{ url_for('add_review_page') }}">Add Review</a> |
+        <a href="{{ url_for('about_page') }}">About</a> 
+
+    </nav>
+
+    <hr>
+
+    <header>
+        <h1>Welcome to The Food Court ⚖️</h1>
+        <p>The final verdict on the best tastes in town.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Our Mission</h2>
+            <p>At The Food Court, we provide a fair platform for food lovers to judge and review their dining experiences. Your honest opinion is the law here!</p>
+        </section>
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; 2026 The Food Court - University Project</p>
+    </footer>
+
+</body>
+</html>
