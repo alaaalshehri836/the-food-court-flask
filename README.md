@@ -4,6 +4,8 @@ A full-stack restaurant review website built with **HTML, CSS, JavaScript, Flask
 
 Group project for the **Web Data Analysis** course (2026).
 
+**Live demo:** https://the-food-court-ashen.vercel.app
+
 ![Home page](docs/screenshots/home.png)
 
 ## Features
